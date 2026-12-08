@@ -1,5 +1,26 @@
 function moveScenery() {
   // TODO 2: Move background scenery based on current level speed
+  for (var i = 0; i < scenery.building.instances.length ; i++){
+  var buildingInstance = scenery.building.instances[i];
+
+  buildingInstance.speedX += currentLevel.speed;
+
+  if (buildingInstance.x + buildingInstance.width < 0){
+    buildingInstance.x = scenery.building.loopWidth;
+   }
+  } 
+  
+  for (var i = 0; i < scenery.lamp.instances.length; i++){
+  var lampInstance = scenery.lamp.instances[i];
+
+  lampInstance.speedX += currentLevel.speed;
+  console.log(lampInstance.speedX);
+
+  if (lampInstance.x + lampInstance.width < 0){
+    lampInstance.x = scenery.lamp.loopWidth;
+
+    }
+  } 
 }
 
 function generateLevel() {
