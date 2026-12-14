@@ -16,30 +16,30 @@ const scenery = {
     loopWidth: 1400,
     instances: [
       //farthest layer (maybe lower in opacity or blurred out or overlayed with color losing saturation)
-      // { x: 550, width: 50, height: 100, speedX: -5 },
+      { x: 550, width: 50, height: 500, speedX: -0 },
 
       //middle layer
-      { x: 10, width: 100, height: 300, speedX: -2 },
-      { x: 130, width: 80, height: 250, speedX: -2 },
-      { x: 360, width: 120, height: 200, speedX: -2 },
-      { x: 500, width: 100, height: 360, speedX: -2 },
-      { x: 680, width: 80, height: 200, speedX: -2 },
-      { x: 800, width: 160, height: 250, speedX: -2 },
-      { x: 1100, width: 120, height: 300, speedX: -2 },
-      { x: 1300, width: 160, height: 230, speedX: -2 },
+      { x: 10, width: 100, height: 300, speedX: -1 },
+      { x: 130, width: 80, height: 250, speedX: -1 },
+      { x: 360, width: 120, height: 200, speedX: -1 },
+      { x: 500, width: 100, height: 360, speedX: -1 },
+      { x: 680, width: 80, height: 200, speedX: -1 },
+      { x: 800, width: 160, height: 250, speedX: -1 },
+      { x: 1100, width: 120, height: 300, speedX: -1 },
+      { x: 1300, width: 160, height: 230, speedX: -1 },
 
       //closest layer 
-      // { x: 150, width: 300, height: 300, speedX: -1 },
+      // { x: 150, width: 300, height: 300, speedX: -3 },
     ],
   },
   lamp: {
     imageUrl: "images/backgrounds/lamp.png",
     loopWidth: 1400,
     instances: [
-      { x: 20, width: 50, height: 150, speedX: 0 },
-      { x: 420, width: 50, height: 150, speedX: 0 },
-      { x: 820, width: 50, height: 150, speedX: 0 },
-      { x: 1220, width: 50, height: 150, speedX: 0 },
+      { x: 20, width: 50, height: 150, speedX: -1 },
+      { x: 420, width: 50, height: 150, speedX: -1 },
+      { x: 820, width: 50, height: 150, speedX: -1 },
+      { x: 1220, width: 50, height: 150, speedX: -1 },
     ],
   },
 };

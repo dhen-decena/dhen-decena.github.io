@@ -1,9 +1,10 @@
 function moveScenery() {
   // TODO 2: Move background scenery based on current level speed
   for (var i = 0; i < scenery.building.instances.length ; i++){
+
   var buildingInstance = scenery.building.instances[i];
 
-  buildingInstance.speedX += currentLevel.speed;
+  buildingInstance.x += buildingInstance.speedX - currentLevel.speed;
 
   if (buildingInstance.x + buildingInstance.width < 0){
     buildingInstance.x = scenery.building.loopWidth;
@@ -13,8 +14,7 @@ function moveScenery() {
   for (var i = 0; i < scenery.lamp.instances.length; i++){
   var lampInstance = scenery.lamp.instances[i];
 
-  lampInstance.speedX += currentLevel.speed;
-  console.log(lampInstance.speedX);
+  lampInstance.x += lampInstance.speedX - currentLevel.speed;
 
   if (lampInstance.x + lampInstance.width < 0){
     lampInstance.x = scenery.lamp.loopWidth;
@@ -25,10 +25,26 @@ function moveScenery() {
 
 function generateLevel() {
   // TODO 3: Generate the current level's game objects
+  for ( var i = 0; i < currentLevel.gameObjects.length; i ++){
+    var currentObject = currentLevel.gameObjects[i];
+    create(currentObject);
+    console.log(currentObject.type + currentObject.kind)
+  }
 }
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
+  if (obj === "obstacle"){
+    make();
+  } else if (obj === "enemy"){
+      make();
+  } else if (obj === "powerup"){
+      make();
+  } else if (obj === "goal"){
+      make();
+  } else if (obj === "platform"){
+      make();
+  }
 }
 
 function filterObjects(type) {
