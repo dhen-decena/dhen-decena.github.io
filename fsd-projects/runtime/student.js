@@ -25,7 +25,7 @@ function moveScenery() {
 
 function generateLevel() {
   // TODO 3: Generate the current level's game objects
-  for ( var i = 0; i < currentLevel.gameObjects.length; i ++){
+  for ( var i = 0; i < currentLevel.gameObjects.length; i++){
     var currentObject = currentLevel.gameObjects[i];
     create(currentObject);
     console.log(currentObject.type + currentObject.kind)
@@ -34,21 +34,30 @@ function generateLevel() {
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
-  if (obj === "obstacle"){
-    make();
-  } else if (obj === "enemy"){
-      make();
-  } else if (obj === "powerup"){
-      make();
-  } else if (obj === "goal"){
-      make();
-  } else if (obj === "platform"){
-      make();
+  if (obj.type === "obstacle"){
+    return makeObstacle();
+  } else if (obj.type === "enemy"){
+      return makeEnemy();
+  } else if (obj.type === "powerup"){
+      return makePowerup();
+  } else if (obj.type === "goal"){
+      return makeGoal();
+  } else if (obj.type === "platform"){
+      return makePlatform();
   }
+
 }
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
+  var placeholder = [];
+  for (var i = 0; i < gameObjects.length; i++){
+    if (gameObjects === type){
+      placeholder.push(gameObjects);
+      return placeholder; 
+    }
+    console.log(placeholder);
+  }
 }
 
 function moveGameObjects(objectList) {
