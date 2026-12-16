@@ -11,12 +11,23 @@ const scenery = {
     loopWidth: 0,
     instances: [{ x: 80, y: 130, width: 90, height: 90 }],
   },
-  building: {
+
+  building2: {
     imageUrl: "images/backgrounds/building.png",
     loopWidth: 1400,
     instances: [
       //farthest layer (maybe lower in opacity or blurred out or overlayed with color losing saturation)
-      { x: 550, width: 50, height: 500, speedX: -0 },
+      { x: 10, width: 50, height: 500, speedX: 0 },
+      { x: 130, width: 100, height: 300, speedX: 0 },
+      { x: 360, width: 80, height: 250, speedX: 0 },
+      { x: 1150, width: 120, height: 200, speedX: 0 }
+    ]
+  },
+  building: {
+    imageUrl: "images/backgrounds/building.png",
+    loopWidth: 1400,
+    instances: [
+      
 
       //middle layer
       { x: 10, width: 100, height: 300, speedX: -1 },

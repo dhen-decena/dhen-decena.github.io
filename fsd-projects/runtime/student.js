@@ -10,6 +10,17 @@ function moveScenery() {
     buildingInstance.x = scenery.building.loopWidth;
    }
   } 
+
+  for (var i = 0; i < scenery.building2.instances.length ; i++){
+
+  var building2Instance = scenery.building2.instances[i];
+
+  building2Instance.x += building2Instance.speedX - currentLevel.speed;
+
+  if (building2Instance.x + building2Instance.width < 0){
+    building2Instance.x = scenery.building2.loopWidth;
+   }
+  } 
   
   for (var i = 0; i < scenery.lamp.instances.length; i++){
   var lampInstance = scenery.lamp.instances[i];
@@ -28,7 +39,8 @@ function generateLevel() {
   for ( var i = 0; i < currentLevel.gameObjects.length; i++){
     var currentObject = currentLevel.gameObjects[i];
     create(currentObject);
-    console.log(currentObject.type + currentObject.kind)
+    console.log(currentObject.type)
+    console.log(currentObject.kind)
   }
 }
 
@@ -50,14 +62,14 @@ function create(obj) {
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
-  var placeholder = [];
-  for (var i = 0; i < gameObjects.length; i++){
-    if (gameObjects === type){
-      placeholder.push(gameObjects);
-      return placeholder; 
-    }
-    console.log(placeholder);
-  }
+  // var placeholder = [];
+  // for (var i = 0; i < gameObjects.length; i++){
+  //   if (gameObjects === type){
+  //     placeholder.push(gameObjects);
+  //     return; 
+  //   }
+  //   console.log(placeholder);
+  // }
 }
 
 function moveGameObjects(objectList) {
